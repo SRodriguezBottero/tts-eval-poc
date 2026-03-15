@@ -1,0 +1,158 @@
+{
+  "simple": [
+    {
+      "id": "S01",
+      "text": "Good morning, welcome to our office.",
+      "category": "greeting"
+    },
+    {
+      "id": "S02",
+      "text": "The weather today is sunny with a high of seventy-two degrees.",
+      "category": "informational"
+    },
+    {
+      "id": "S03",
+      "text": "Please press one for sales or two for support.",
+      "category": "ivr"
+    },
+    {
+      "id": "S04",
+      "text": "Thank you for your purchase. Your order has been confirmed.",
+      "category": "transactional"
+    },
+    {
+      "id": "S05",
+      "text": "The meeting is scheduled for three o'clock in the afternoon.",
+      "category": "scheduling"
+    },
+    {
+      "id": "S06",
+      "text": "Our office is located at 123 Main Street, second floor.",
+      "category": "directions"
+    },
+    {
+      "id": "S07",
+      "text": "Your account balance is four hundred and fifty-six dollars.",
+      "category": "financial"
+    },
+    {
+      "id": "S08",
+      "text": "This call may be recorded for quality assurance purposes.",
+      "category": "disclaimer"
+    },
+    {
+      "id": "S09",
+      "text": "The next available appointment is on Monday at ten a.m.",
+      "category": "scheduling"
+    },
+    {
+      "id": "S10",
+      "text": "We are currently experiencing higher than normal call volume.",
+      "category": "ivr"
+    }
+  ],
+  "intermediate": [
+    {
+      "id": "I01",
+      "text": "Wow! Did you see the fireworks last night? They were spectacular!",
+      "category": "exclamation"
+    },
+    {
+      "id": "I02",
+      "text": "I'm sorry to hear about your loss. Please accept my deepest condolences.",
+      "category": "empathy"
+    },
+    {
+      "id": "I03",
+      "text": "Wait, are you serious? That's the best news I've heard all week!",
+      "category": "surprise"
+    },
+    {
+      "id": "I04",
+      "text": "On one hand, the proposal looks promising; on the other hand, the risks are significant.",
+      "category": "contrast"
+    },
+    {
+      "id": "I05",
+      "text": "She whispered, 'Don't make a sound,' then slowly opened the creaking door.",
+      "category": "narrative"
+    },
+    {
+      "id": "I06",
+      "text": "First, preheat the oven to 350 degrees. Next, mix the flour and sugar. Finally, bake for 25 minutes.",
+      "category": "sequential"
+    },
+    {
+      "id": "I07",
+      "text": "The CEO announced record profits, but employees wondered: where are the raises?",
+      "category": "rhetorical"
+    },
+    {
+      "id": "I08",
+      "text": "Running through the rain, laughing and splashing... those were the days we'll never forget.",
+      "category": "nostalgia"
+    },
+    {
+      "id": "I09",
+      "text": "Dr. Smith asked, 'Have you been taking your medication regularly?' The patient hesitated before answering.",
+      "category": "dialogue"
+    },
+    {
+      "id": "I10",
+      "text": "The stock market crashed 12% yesterday — analysts are calling it the worst drop since 2008.",
+      "category": "news"
+    }
+  ],
+  "complex": [
+    {
+      "id": "C01",
+      "text": "Your login credentials are: Username: NightOwl_Alpha, Password: 3ch3l0n_X9#. Please change them upon first login.",
+      "category": "alphanumeric"
+    },
+    {
+      "id": "C02",
+      "text": "The patient presented with pneumonoultramicroscopicsilicovolcanoconiosis, a condition affecting the lungs due to inhalation of very fine silica dust.",
+      "category": "medical"
+    },
+    {
+      "id": "C03",
+      "text": "Navigate to coordinates 40 degrees 42 minutes 46 seconds North, 74 degrees 0 minutes 21 seconds West for the rendezvous point.",
+      "category": "coordinates"
+    },
+    {
+      "id": "C04",
+      "text": "The colonel scheduled the reconnaissance mission for 0300 hours. 'Remember,' he said, 'radio silence until we reach checkpoint Bravo-Seven-Niner.'",
+      "category": "military"
+    },
+    {
+      "id": "C05",
+      "text": "According to equation E equals mc squared, where E is energy, m is mass, and c is the speed of light at approximately 299,792,458 meters per second.",
+      "category": "scientific"
+    },
+    {
+      "id": "C06",
+      "text": "Error code 0xDEADBEEF was thrown at line 4,096 of module authentication_handler.py. Stack trace indicates a null pointer exception in the OAuth2 callback.",
+      "category": "technical"
+    },
+    {
+      "id": "C07",
+      "text": "The recipe calls for 2 and three-quarter cups of all-purpose flour, one-half teaspoon of baking soda, and 1.75 ounces of dark chocolate, chopped finely.",
+      "category": "fractions"
+    },
+    {
+      "id": "C08",
+      "text": "Flight UA-2847 departs from JFK at 14:35 EST, arrives at LAX at 17:50 PST, with a layover at ORD lasting 1 hour and 22 minutes.",
+      "category": "aviation"
+    },
+    {
+      "id": "C09",
+      "text": "The chemical compound CH3CH2OH, commonly known as ethanol, has a boiling point of 78.37 degrees Celsius and a molecular weight of 46.07 grams per mole.",
+      "category": "chemistry"
+    },
+    {
+      "id": "C10",
+      "text": "Ladies and gentlemen, the final score: Manchester United 3, Liverpool 2. Goals from Fernández at the 12th and 67th minutes, and a last-minute winner by Rashford in the 90th plus 3.",
+      "category": "sports"
+    }
+  ]
+}
