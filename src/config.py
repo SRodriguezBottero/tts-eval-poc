@@ -81,7 +81,7 @@ MODELS = [
         name="elevenlabs",
         provider="elevenlabs",
         model_id="eleven_multilingual_v2",
-        voice="pMsXgVXv3BLzUgSXRplE",
+        voice="kBH8aZKvTWrL99WDyFZq",
     ),
     TTSModelConfig(
         name="deepgram",

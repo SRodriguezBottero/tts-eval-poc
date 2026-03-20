@@ -160,16 +160,18 @@ def _generate_aws_polly(config: TTSModelConfig, text: str) -> tuple[bytes, int]:
     """Genera audio con AWS Polly."""
     import boto3
 
+    # Polly generative engine only supports 8000, 16000, 22050 Hz
+    polly_sample_rate = 16000
     client = boto3.client("polly", region_name=AWS_REGION)
     response = client.synthesize_speech(
         Text=text,
         OutputFormat="pcm",
         VoiceId=config.voice,
         Engine=config.extra.get("engine", "generative"),
-        SampleRate=str(AUDIO_SAMPLE_RATE),
+        SampleRate=str(polly_sample_rate),
     )
     audio_bytes = response["AudioStream"].read()
-    return audio_bytes, AUDIO_SAMPLE_RATE
+    return audio_bytes, polly_sample_rate
 
 
 def _generate_elevenlabs(config: TTSModelConfig, text: str) -> tuple[bytes, int]:
@@ -190,18 +192,17 @@ def _generate_elevenlabs(config: TTSModelConfig, text: str) -> tuple[bytes, int]
 
 def _generate_deepgram(config: TTSModelConfig, text: str) -> tuple[bytes, int]:
     """Genera audio con Deepgram Aura TTS."""
-    from deepgram import DeepgramClient, SpeakOptions
+    from deepgram import DeepgramClient
 
     client = DeepgramClient(api_key=DEEPGRAM_API_KEY)
-    options = SpeakOptions(model=config.model_id)
-
-    response = client.speak.v("1").save(
-        source={"text": text},
-        options=options,
-        filename="/tmp/_deepgram_temp.wav",
+    audio_chunks = client.speak.v1.audio.generate(
+        text=text,
+        model=config.model_id,
+        container="wav",
+        encoding="linear16",
+        sample_rate=AUDIO_SAMPLE_RATE,
     )
-    with open("/tmp/_deepgram_temp.wav", "rb") as f:
-        audio_bytes = f.read()
+    audio_bytes = b"".join(audio_chunks)
     return audio_bytes, AUDIO_SAMPLE_RATE
 
 
